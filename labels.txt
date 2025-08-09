@@ -1,0 +1,2 @@
+0 diseased leaf
+1 healthy leaf
